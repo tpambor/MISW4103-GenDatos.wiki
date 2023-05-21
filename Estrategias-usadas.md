@@ -8,8 +8,8 @@ Para esta estrategia se usó la característica de "Scenario Outline" de Gherkin
 
 Para otros casos se consideraron, por ejemplo, textos cortos, fechas anteriores o posteriores a la actual, etc.
 
-Estas pruebas pueden encontrarse en la carpeta "Kraken-Apriori" y en total, considerando los diferentes valores en las entradas, se tienen 48 pruebas.
-Al ejecutar estas pruebas se encontraron siete defectos, los cuales fueron reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), con números 3, 4, 5, 6, 7, 9 y 10.
+Estas pruebas pueden encontrarse en la carpeta "Kraken-Apriori" y en total, considerando los diferentes valores en las entradas, se tienen 51 pruebas.
+Al ejecutar estas pruebas se encontraron ocho defectos, los cuales fueron reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), con números 3, 4, 5, 6, 7, 9, 10 y 11.
 
 ## Datos (pseudo) aleatorio dinámico
 
