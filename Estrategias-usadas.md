@@ -2,13 +2,13 @@ Las estrategias usadas para la generación de los datos de prueba y escenarios s
 
 ## Datos A-priori
 
-Para esta estrategia se usó la característica de "Scenario Outline" de Gherkin, con Kraken, y se definieron los datos manualmente. Teniendo como base las funcionalidades que se han venido probando en entregas anteriores, se crearon nuevos escenarios para probar las validaciones en diferentes campos de entrada. Por ejemplo, el archivo "tag-name.feature" incluye las validaciones para el campo "Name" de la funcionalidad de crear Tag y se consideran los siguientes escenarios: texto normal, en blanco, texto muy largo, repetido, caracteres especiales:
+Para esta estrategia se usó la característica de "Scenario Outline" de Gherkin, con Kraken, y se definieron los datos manualmente. Teniendo como base las funcionalidades que se han venido probando en entregas anteriores, se crearon nuevos escenarios para probar las validaciones en diferentes campos de entrada. Por ejemplo, el archivo "tag-name.feature" incluye las validaciones para el campo "Name" de la funcionalidad de crear Tag y se consideran los siguientes escenarios: texto normal, en blanco, texto muy largo, repetido, caracteres especiales y emojis:
 
-![image](https://github.com/tpambor/MISW4103-GenDatos/assets/26026771/4150cb07-ff93-4212-a17f-e092867063ba)
+![image](https://github.com/tpambor/MISW4103-GenDatos/assets/26026771/b5e915aa-3059-4de5-8566-6e100cbd43d1)
 
 Para otros casos se consideraron, por ejemplo, textos cortos, fechas anteriores o posteriores a la actual, etc.
 
-Estas pruebas pueden encontrarse en la carpeta "Kraken-Apriori" y en total, considerando los diferentes valores en las entradas, se tienen 46 pruebas.
+Estas pruebas pueden encontrarse en la carpeta "Kraken-Apriori" y en total, considerando los diferentes valores en las entradas, se tienen 48 pruebas.
 Al ejecutar estas pruebas se encontraron siete defectos, los cuales fueron reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), con números 3, 4, 5, 6, 7, 9 y 10.
 
 ## Datos (pseudo) aleatorio dinámico
@@ -24,3 +24,8 @@ Se tienen 21 escenarios en Cypress y 21 escenarios en Kraken. En el caso de Krak
 ![image](https://github.com/tpambor/MISW4103-GenDatos/assets/26026771/a7f2ffe2-9048-495d-9528-a3f51fdfdaea)
 
 Con estas pruebas se identificaron dos defectos, reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), el 1 y el 2.
+
+En el caso de Cypress, se usa la librería Faker.js, por ejemplo, aquí se genera el título y la descripción del post usando varias palabras generadas aleatoriamente:
+
+![image](https://github.com/tpambor/MISW4103-GenDatos/assets/26026771/991bb8c0-6603-4260-8d4a-1708c1d601be)
+
