@@ -9,7 +9,7 @@ Para esta estrategia se usó la característica de "Scenario Outline" de Gherkin
 Para otros casos se consideraron, por ejemplo, textos cortos, fechas anteriores o posteriores a la actual, etc.
 
 Estas pruebas pueden encontrarse en la carpeta "Kraken-Apriori" y en total, considerando los diferentes valores en las entradas, se tienen 46 pruebas.
-Al ejecutar estas pruebas se encontraron siete defectos, los cuales fueron reportados en (Issues)[https://github.com/tpambor/MISW4103-GenDatos/issues], con números 3, 4, 5, 6, 7, 9 y 10.
+Al ejecutar estas pruebas se encontraron siete defectos, los cuales fueron reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), con números 3, 4, 5, 6, 7, 9 y 10.
 
 ## Datos (pseudo) aleatorio dinámico
 
@@ -23,4 +23,4 @@ Se tienen 21 escenarios en Cypress y 21 escenarios en Kraken. En el caso de Krak
 
 ![image](https://github.com/tpambor/MISW4103-GenDatos/assets/26026771/a7f2ffe2-9048-495d-9528-a3f51fdfdaea)
 
-Con estas pruebas se identificaron dos defectos, reportados en (Issues)[https://github.com/tpambor/MISW4103-GenDatos/issues], el 1 y el 2.
+Con estas pruebas se identificaron dos defectos, reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), el 1 y el 2.
