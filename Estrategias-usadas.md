@@ -17,10 +17,13 @@ Para esta estrategia se usó el generador de datos Mockaroo ya que permite gener
 Mockaroo ofrece una amplia gama de tipos de datos, como nombres, direcciones, email, correo electrónico, locación y urls. También permite definir esquemas personalizados con campos específicos y reglas de generación, lo que brinda flexibilidad para adaptar los datos generados a los requisitos de la prueba.
 ![image](https://github.com/tpambor/MISW4103-GenDatos/assets/1694425/21ff626e-681c-4654-8103-76b84160f904)
 
-La integración de Mockaroo con Cypress es sencilla y se puede lograr mediante la creación de un comando personalizado en Cypress. Esto permite acceder fácilmente a los datos generados en tus pruebas y utilizarlos en tus acciones y aserciones, la unica limitante es la versión de prueba solo permite 1000 por dia. 
-para esto se creeo un shemas con la definicion de los campos https://mockaroo.com/schemas/ ademas de crear la api, para poder ser consultada desde cypress. 
+La integración de Mockaroo con Cypress es sencilla y se puede lograr mediante la creación de un comando personalizado en Cypress. Esto permite acceder fácilmente a los datos generados en tus pruebas y utilizarlos en tus acciones y aserciones, la unica limitante es la versión de prueba solo permite 1000 por dia.
+Para esto se creó un shemas con la definicion de los campos https://mockaroo.com/schemas/ además de crear la api, para poder ser consultada desde cypress. 
 
 ![image](https://github.com/tpambor/MISW4103-GenDatos/assets/1694425/e8304c1a-7831-410f-a93b-d325c251051b)
+
+Una de las ventajas es el ahorro de tiempo y esfuerzo, ya que al generar datos automatizados con Mockaroo, se ahorra tiempo en la creación manual de conjuntos de datos de prueba. Esto acelera el proceso de desarrollo de pruebas y facilita la escalabilidad de tus pruebas automatizadas.
+
 
 ## Datos aleatorios
 
